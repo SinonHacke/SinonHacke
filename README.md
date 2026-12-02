@@ -195,7 +195,13 @@ me = AIEngineer()
 
 <p align="center">
   <a href="https://github.com/SinonHacke">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-24292E?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/abdelrhman-ismail-40119b423/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+  <a href="https://www.kaggle.com/abdulrhmanbadawy">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=FFFFFF" alt="Kaggle" />
   </a>
 </p>
 
